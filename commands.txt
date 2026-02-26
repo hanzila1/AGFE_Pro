@@ -1,0 +1,16 @@
+python agfe_pro.py "D:\A Survey of Pakistan\D12-1\ortho\D12 1.tif" -f buildings -k AIzaSyDz58FeLPSnz3u-9Do85a5oNMfgEGIAqj8 --no-watershed
+
+
+python agfe_pro.py "D:\A Survey of Pakistan\D12-1\ortho\D12 1.tif" -f roads -k AIzaSyDz58FeLPSnz3u-9Do85a5oNMfgEGIAqj8
+
+
+python agfe_pro.py "D:\A Survey of Pakistan\Change Detection\landsat, time series method\landsat\2002.tif" -f water -k AIzaSyCeh6UsXeFLG70bnJl1Kg8CNRPTD3Fd-hM 
+
+
+python agfe_pro.py "E:\Sentinel_Im.tif" -f waterlines -k AIzaSyCeh6UsXeFLG70bnJl1Kg8CNRPTD3Fd-hM 
+
+
+
+
+
+python agfe_pro.py "E:\PlanetLabs_Im.tif" -f roads -k AIzaSyDz58FeLPSnz3u-9Do85a5oNMfgEGIAqj8 --epsg 32643

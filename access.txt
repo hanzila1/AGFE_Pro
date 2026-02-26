@@ -1,0 +1,44 @@
+AIzaSyCeh6UsXeFLG70bnJl1Kg8CNRPTD3Fd-hM
+
+models/nano-banana-pro-preview
+
+python agfe.py D:\D12\ortho\D12.tif -f roads -k AIzaSyCeh6UsXeFLG70bnJl1Kg8CNRPTD3Fd-hM
+
+python agfe_pro.py "E:\Sentinel_Im.tif" -f water -k AIzaSyCeh6UsXeFLG70bnJl1Kg8CNRPTD3Fd-hM --tiles
+
+
+python agfe_pro.py D:\D12\ortho\D12.tif -f roads -k AIzaSyCeh6UsXeFLG70bnJl1Kg8CNRPTD3Fd-hM --epsg 32643
+
+D:\Survey of Pakistan\Change Detection\landsat,
+
+
+
+python agfe_pro.py E:\Sentinel_Im.tif -f waterlines -k AIzaSyCeh6UsXeFLG70bnJl1Kg8CNRPTD3Fd-hM --epsg 32643 
+
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Extract roads (primary, secondary, tertiary, streets, tracks)
+python agfe_pro.py image.tif -f roads -k YOUR_API_KEY --epsg 32643
+
+# Extract streams/nalas/rivers as lines
+python agfe_pro.py image.tif -f waterlines -k YOUR_API_KEY --epsg 32643
+
+# Extract railway
+python agfe_pro.py image.tif -f railway -k YOUR_API_KEY --epsg 32643
+
+# Extract water bodies as polygons
+python agfe_pro.py image.tif -f water -k YOUR_API_KEY --epsg 32643
+
+
+
+3D 
+
+
+
+# 3D Buildings
+python agfe_pro.py "D:\D12\ortho\D12.tif" -f buildings -k YOUR_KEY --epsg 32643 --dsm "D:\D12\dem\D12 1.tif"
+
+# 3D Roads  
+python agfe_pro.py "D:\D12\ortho\D12.tif" -f buildings -k AIzaSyCeh6UsXeFLG70bnJl1Kg8CNRPTD3Fd-hM --epsg 32643 --dsm "D:\D12\dem\D12 1.tif"
